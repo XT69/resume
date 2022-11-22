@@ -40,12 +40,13 @@ body {
  text-decoration: none;
  	
  }
+ main{background: #fff0ff;border-radius: 25px;}
 .container .side {
   position: absolute;
   width: 20rem;
   background: #fff;
   border-radius: 5px;
-  box-shadow: 0 5px 20px #bbb;
+  box-shadow: 0 5px 20px #baadbb;
   box-sizing: border-box;
   padding: 1rem; }
   .container .side .me {
@@ -115,7 +116,7 @@ body {
   margin-left: 22rem;
   background: #fff;
   border-radius: 5px;
-  box-shadow: 0 5px 20px #bbb;
+  box-shadow: 0 5px 20px #baadbb;
   box-sizing: border-box;
   padding: 1rem; }
   .container .main .info-unit ul {
