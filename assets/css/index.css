@@ -28,6 +28,18 @@ body {
 /* -------------------------------------------------
  * 主体部分
  * ------------------------------------------------- */
+ .icon {
+   width: 1.2em;
+   height: 1.2em;
+   vertical-align: -0.15em;
+   fill: currentColor;
+   overflow: hidden;
+ }
+ a{color: skyblue;}
+ li:hover{color: skyblue;
+ text-decoration: none;
+ 	
+ }
 .container .side {
   position: absolute;
   width: 20rem;
