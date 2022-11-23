@@ -3,7 +3,7 @@
  * 公共部分
  * ------------------------------------------------- */
 body {
-  background: #e5e5e5 url(../../assets/images/background.png);
+  background: #e5e5e5 url(../../assets/images/background.jpg);
   width: 100%;
   overflow-x: hidden;
   padding: 1rem 10%;
@@ -35,8 +35,8 @@ body {
  * 主体部分
  * ------------------------------------------------- */
  .icon {
-   width: 1.2em;
-   height: 1.2em;
+   width: 0.6em;
+   height: 0.6em;
    vertical-align: -0.15em;
    fill: currentColor;
    overflow: hidden;
