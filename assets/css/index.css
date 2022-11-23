@@ -3,13 +3,15 @@
  * 公共部分
  * ------------------------------------------------- */
 body {
-  background: #e5e5e5 url(../../assets/images/background.png);
+  background: #e5e5e5 url(../../assets/images/background.jpg);
   width: 100%;
   overflow-x: hidden;
   padding: 1rem 10%;
   padding-bottom: 0;
   box-sizing: border-box;
-  font-size: .9em; }
+  font-size: .9em;
+   height：auto;
+  cursor:url('../../assets/images/jingcaishike.png'),auto; }
   body .fa {
     margin-right: .3em; }
   body .info-unit {
@@ -24,6 +26,24 @@ body {
  * ------------------------------------------------- */
 .header {
   display: none; }
+ nav{
+  	position:fixed;
+	top:0;
+	left:0;
+	right:0;
+	bottom:6;
+	background-color:pink;
+	background-image: linear-gradient(to right,lightpink,pink,hotpink);
+	height:50px;
+	z-index:2;
+	font-size: 26px;}
+	nav ul{
+		overflow: hidden;
+	}
+
+
+
+
 
 /* -------------------------------------------------
  * 主体部分
@@ -180,7 +200,7 @@ aside {
     border-radius: 19px 0 0 10px;
     -webkit-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
     box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
-    background: #1abc9c; }
+    background: #ffbdfe; }
     aside ul li a {
       display: inline-block;
       width: 80px;
@@ -199,7 +219,7 @@ progress::-webkit-progress-bar {
   background-color: #e0eaf0; }
 
 progress::-webkit-progress-value {
-  background-color: #1abc9c; }
+  background-color: #08d0da; }
 
 progress::-moz-progress-bar {
   background-color: #e0eaf0; }
