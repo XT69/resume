@@ -35,8 +35,8 @@ body {
  * 主体部分
  * ------------------------------------------------- */
  .icon {
-   width: 30px;
-   height: 30px;
+   width: 20px;
+   height: 20px;
    vertical-align: -0.15em;
    fill: currentColor;
    overflow: hidden;
