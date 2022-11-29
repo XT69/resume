@@ -26,6 +26,27 @@ body {
  * ------------------------------------------------- */
 .header {
   display: none; }
+ nav{
+  	position:fixed;
+	top:0;
+	left:0;
+	right:0;
+	bottom:6;
+	background-color:pink;
+	background-image: linear-gradient(to right,lightpink,pink,hotpink);
+	height:50px;
+	z-index:2;
+	font-size: 26px;}
+	nav ul{
+		overflow: hidden;
+	}
+	nav ul li {
+	    display: inline-block;
+	    line-height: 50px;
+	    float: right;
+	    margin-right:30px;
+	    height: inherit;
+	}
 
 
 
