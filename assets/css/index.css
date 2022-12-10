@@ -26,27 +26,41 @@ body {
  * ------------------------------------------------- */
 .header {
   display: none; }
- nav{
-  	position:fixed;
-	top:0;
-	left:0;
-	right:0;
-	bottom:6;
-	background-color:pink;
-	background-image: linear-gradient(to right,lightpink,pink,hotpink);
-	height:50px;
-	z-index:2;
-	font-size: 26px;}
-	nav ul{
-		overflow: hidden;
-	}
-	nav ul li {
-	    display: inline-block;
-	    line-height: 50px;
-	    float: right;
-	    margin-right:30px;
-	    height: inherit;
-	}
+.one ul, .one li {
+	margin: 0;
+	padding: 0;
+}
+.one ul {
+	background: gray;
+	list-style: none;
+	width: 100%;
+}
+.one li {
+	float: left;
+	position: relative;
+	width:auto;
+}
+.one a {background-color: pink;
+
+	color: #FFFFFF;
+	display: block;
+	font: bold 12px/20px sans-serif;
+	padding: 10px 25px;
+	text-align: center;
+	text-decoration: none;
+	-webkit-transition: all .25s ease;
+	-moz-transition: all .25s ease;
+	-ms-transition: all .25s ease;
+	-o-transition: all .25s ease;
+	transition: all .25s ease;	font-size: 20px;
+}
+.one li:hover a {
+	background: #999e8f;
+}
+
+
+
+
 
 
 
